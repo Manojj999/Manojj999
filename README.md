@@ -1,37 +1,59 @@
-### Hello there, I'm [Manoj](https://manojjasoliya.tech) 👋
+<div align="center">
 
-<a href="https://www.linkedin.com/in/manoj-jasoliya/" target="_blank">
-  <img align="left" alt="Manoj's LinkedIn" width="20px" src="https://raw.githubusercontent.com/Manojj999/Manojj999/master/assets/linkedin.svg" />
-</a>
+# Hi, I'm Manoj Jasoliya 👋
 
-<a href="https://twitter.com/manoj_jasoliya" target="_blank">
-  <img align="left" alt="Manoj | Twitter" width="21px" src="https://raw.githubusercontent.com/Manojj999/Manojj999/master/assets/twitter.svg" />
-</a>
+### React Native & MERN Stack Developer
 
+Shipping production **iOS, Android & web** apps to the App Store and Google Play.
 
-<br />
-<br />
+<p>
+  <a href="https://manojj-portfolio.vercel.app"><img src="https://img.shields.io/badge/-Portfolio-0A66C2?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/manoj-jasoliya/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/Manojjxx"><img src="https://img.shields.io/badge/-X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:jasoliyamanoj999@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Hello, I'm Manoj Jasoliya, self-taught frontEnd Mobile developer from India.
+</div>
 
-- 🔭 I’m currently working on: Front development (React and React-Native)
-- 📫 How to reach me: jasoliyamanoj999@gmail.com
+---
 
-**Languages and Tools:**  
+## ⚡ Highlights
 
-<code><img height="20" src="https://seeklogo.com/images/J/javascript-js-logo-2949701702-seeklogo.com.png"></code>
-<code><img height="20" src="https://seeklogo.com/images/R/react-logo-7B3CE81517-seeklogo.com.png"></code>
-<code><img height="20" src="https://seeklogo.com/images/R/redux-logo-9CA6836C12-seeklogo.com.png"></code>
-<code><img height="20" src="https://seeklogo.com/images/H/html5-logo-EF92D240D7-seeklogo.com.png"></code>
-<code><img height="20" src="https://seeklogo.com/images/C/css3-logo-8724075274-seeklogo.com.png"></code>
+| | |
+| :--- | :--- |
+| 📱 **Mobile-first** | React Native · Expo · Redux Toolkit · Firebase · RealmDB |
+| 🧩 **Full stack** | React · Node.js · Express · MongoDB · Socket.IO · Redis |
+| 🚀 **Shipped** | App Store & Play apps across maps, e-learning, realtime & media |
+| 📍 **Based in** | Gujarat, India · Open to remote |
 
+---
 
+## 🏆 Featured work
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Manojj999&show_icons=true&theme=tokyonight&hide_border=true" alt="Manoj Jasoliya's Github Stats">
+| Project | What it is | Impact |
+| :--- | :--- | :--- |
+| **[GeoSmarts](https://geosmarts.com/)** | Interactive geography hub + classroom RN app | Live globe · multiplayer · teacher/student RBAC |
+| **[ChessX](https://apps.apple.com/us/app/chessx-chess-rpg-arena/id6444058870)** | Live chess RPG arena | Socket.IO + Redis · App Store · CI/CD |
+| **[L'Oréal Access IN](https://play.google.com/store/apps/details?id=com.appectual.hairdresser)** | Salon e-learning | **100K+** Play downloads · **4.3★** |
 
-<br/>
+→ Full case studies: [manojj-portfolio.vercel.app](https://manojj-portfolio.vercel.app)
 
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manojj999&layout=default&show_icons=true&theme=tokyonight" alt="Manoj Jasoliya's Github Stats">
+---
 
+## 🛠️ Stack
 
+<p>
+  <img src="https://skillicons.dev/icons?i=react,typescript,javascript,nodejs,express,mongodb,redux,firebase,aws,figma,git,githubactions" alt="Tech stack" />
+</p>
 
+`React Native` · `Expo` · `Zustand` · `Socket.IO` · `Redis` · `Supabase` · `Detox` · `Jest`
+
+---
+
+<div align="center">
+
+### 💬 Let's build something that ships
+
+[Portfolio](https://manojj-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/manoj-jasoliya/) · [Email](mailto:jasoliyamanoj999@gmail.com)
+
+</div>
