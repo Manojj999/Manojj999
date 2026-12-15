@@ -7,7 +7,7 @@
 Shipping production **iOS, Android & web** apps to the App Store and Google Play.
 
 <p>
-  <a href="https://manojj-portfolio.vercel.app"><img src="https://img.shields.io/badge/-Portfolio-0A66C2?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://manoj-jasoliya.vercel.app"><img src="https://img.shields.io/badge/-Portfolio-0A66C2?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/manoj-jasoliya/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://twitter.com/Manojjxx"><img src="https://img.shields.io/badge/-X-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:jasoliyamanoj999@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -36,7 +36,7 @@ Shipping production **iOS, Android & web** apps to the App Store and Google Play
 | **[ChessX](https://apps.apple.com/us/app/chessx-chess-rpg-arena/id6444058870)** | Live chess RPG arena | Socket.IO + Redis · App Store · CI/CD |
 | **[L'Oréal Access IN](https://play.google.com/store/apps/details?id=com.appectual.hairdresser)** | Salon e-learning | **100K+** Play downloads · **4.3★** |
 
-→ Full case studies: [manojj-portfolio.vercel.app](https://manojj-portfolio.vercel.app)
+→ Full case studies: [manoj-jasoliya.vercel.app](https://manoj-jasoliya.vercel.app)
 
 ---
 
@@ -54,6 +54,6 @@ Shipping production **iOS, Android & web** apps to the App Store and Google Play
 
 ### 💬 Let's build something that ships
 
-[Portfolio](https://manojj-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/manoj-jasoliya/) · [Email](mailto:jasoliyamanoj999@gmail.com)
+[Portfolio](https://manoj-jasoliya.vercel.app) · [LinkedIn](https://www.linkedin.com/in/manoj-jasoliya/) · [Email](mailto:jasoliyamanoj999@gmail.com)
 
 </div>
